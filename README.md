@@ -32,5 +32,3 @@ Detailed documentation of the Taxi-v3 environment can be found here:
 
 ---
 
-## 🛠️ Project Structure
-
